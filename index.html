@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rafael Frans</title>
+  <meta name="description" content="Rafael Frans: high school robotics builder and researcher at Henry M. Gunn High School, Palo Alto.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">Rafael Frans</a>
+      <nav aria-label="Sections">
+        <a href="#projects">Projects</a>
+        <a href="#background">Background</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro wrap" aria-labelledby="intro-name">
+      <p class="kicker">Portfolio</p>
+      <h1 id="intro-name">Rafael Frans</h1>
+      <p class="subtitle">High school robotics builder &amp; researcher · Henry M. Gunn High School (Class of 2028), Palo Alto, CA</p>
+      <p class="bio">Building and debugging real-world robotics systems, from imitation learning on desktop robot arms to custom FRC swerve drivetrains and aerial computer vision research.</p>
+      <ul class="contact-links">
+        <li><a href="https://github.com/rafaelfrans">GitHub</a></li>
+        <li><a href="https://huggingface.co/rafaelfrans1">Hugging Face</a></li>
+        <li><a href="mailto:rafi.a.frans@gmail.com">Email</a></li>
+        <!-- Resume: drop assets/resume.pdf, then replace the span below with:
+             <a href="assets/resume.pdf">Resume</a> -->
+        <li><span class="link-muted">Resume (coming soon)</span></li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects wrap" aria-labelledby="projects-heading">
+      <div class="section-head">
+        <h2 id="projects-heading">Projects</h2>
+      </div>
+
+      <article class="project" id="piper">
+        <header class="project-head">
+          <p class="project-meta">
+            <span class="date">Dec 2026 – Present</span>
+          </p>
+          <h3>Leader-Follower Imitation Learning on AgileX PiPER-H Arms</h3>
+          <ul class="project-links">
+            <li><a href="https://github.com/rafaelfrans/piper-lerobot">GitHub</a></li>
+            <li><a href="https://huggingface.co/datasets/rafaelfrans1/piper-push-combined-20261221">Hugging Face Dataset</a></li>
+          </ul>
+        </header>
+        <p>Set up leader-follower teleoperation and local ACT imitation learning on two 6-DoF AgileX PiPER-H arms running Ubuntu 22.04 with an RTX 5070, dual SocketCAN buses (1 Mbps per arm), LeRobot, and no ROS 2. Collected 87 teleoperated push-task episodes (22,142 frames at 15 fps across an overhead Logitech C922 and wrist-mounted Arducam), iterated through v0–v3 policies to fix single-side recovery and add overhead-camera completion detection, and published the dataset on Hugging Face. Next up: gripper pick-and-place tasks.</p>
+        <div class="media-grid media-grid-2">
+          <!-- Drop a setup photo at assets/piper-rig.jpg, then uncomment the img and remove the placeholder div. -->
+          <figure class="media-slot">
+            <!-- <img src="assets/piper-rig.jpg" alt="PiPER-H leader-follower setup on the workbench"> -->
+            <div class="media-placeholder">
+              <span class="media-file">assets/piper-rig.jpg</span>
+              <span class="media-caption">Setup photo</span>
+            </div>
+          </figure>
+          <!-- Drop a v3 rollout clip at assets/piper-v3-rollout.gif (or .mp4), then uncomment and remove the placeholder. For mp4, use a video tag instead of img. -->
+          <figure class="media-slot">
+            <!-- <img src="assets/piper-v3-rollout.gif" alt="v3 autonomous push-task rollout on the PiPER-H follower arm"> -->
+            <div class="media-placeholder">
+              <span class="media-file">assets/piper-v3-rollout.gif</span>
+              <span class="media-caption">v3 autonomous rollout</span>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="aerial">
+        <header class="project-head">
+          <p class="project-meta">
+            <span class="date">Aug 2026 – Present</span>
+            <span class="tag">Gunn / Foothill College Advanced Authentic Research · Synopsys Championship 2027</span>
+          </p>
+          <h3>Compute-Optimal Scaling for Aerial Object Detection</h3>
+        </header>
+        <p>Designing an empirical study on optimal resource allocation between data volume, training epochs, and model size (YOLO11 n/s/m) under fixed training-FLOPs budgets for drone object detection on the VisDrone dataset. Setting up the training pipeline on a local RTX 5070; awaiting Synopsys SRC approval.</p>
+        <div class="media-grid">
+          <!-- Drop the experiment design or scaling plot at assets/aerial-scaling-plot.png, then uncomment the img and remove the placeholder. -->
+          <figure class="media-slot">
+            <!-- <img src="assets/aerial-scaling-plot.png" alt="Experiment design or scaling plot for aerial object detection"> -->
+            <div class="media-placeholder media-placeholder-wide">
+              <span class="media-file">assets/aerial-scaling-plot.png</span>
+              <span class="media-caption">Experiment design / scaling plot (TBD)</span>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="frc">
+        <header class="project-head">
+          <p class="project-meta">
+            <span class="date">Aug 2025 – Present</span>
+            <span class="tag">Drivetrain Co-Lead · Lathe Lead · Mechanism Lead</span>
+          </p>
+          <h3>Gunn Robotics Team (FRC Team 192)</h3>
+        </header>
+        <p>Co-manufactured 10 custom omnidirectional swerve-drive modules with a 5-person team in 6 weeks, machining 100+ aluminum and steel gears, axles, wheel forks, and plates to ±0.001" tolerance on manual mills and lathes. Co-designed the 2027 swerve drivetrain with hot-swappable, wider wheels in a smaller footprint. Led a 7-person team to build a 3-stage gearbox pivot mechanism in 3 weeks, created and ran the summer lathe training curriculum, and wrote grant applications for the team. 2026 season: 2nd place at RC Ventura County District Event, 7th of 39 &amp; alliance captain at East Bay District Event, qualified for FIRST NorCal State Championship.</p>
+        <div class="media-grid">
+          <!-- Drop a swerve, CAD, or competition photo at assets/frc-swerve.jpg, then uncomment the img and remove the placeholder. -->
+          <figure class="media-slot">
+            <!-- <img src="assets/frc-swerve.jpg" alt="Custom swerve module, CAD, or FRC Team 192 competition photo"> -->
+            <div class="media-placeholder media-placeholder-wide">
+              <span class="media-file">assets/frc-swerve.jpg</span>
+              <span class="media-caption">Swerve module / CAD / competition photo</span>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="soccer-cv">
+        <header class="project-head">
+          <p class="project-meta">
+            <span class="date">Jan 2025 – Jun 2026</span>
+          </p>
+          <h3>Soccer Analysis with Computer Vision</h3>
+          <ul class="project-links">
+            <li><a href="https://github.com/rafaelfrans/soccer_ai">GitHub</a></li>
+          </ul>
+        </header>
+        <p>Independent computer vision project analyzing soccer match footage.</p>
+        <p class="more-note">More on GitHub: <a href="https://github.com/rafaelfrans/controls-project">controls-project</a> (motor testing and visualizer).</p>
+        <div class="media-grid">
+          <!-- Drop an annotated tracking frame at assets/soccer-tracking.jpg, then uncomment the img and remove the placeholder. -->
+          <figure class="media-slot">
+            <!-- <img src="assets/soccer-tracking.jpg" alt="Annotated soccer tracking frame from the computer vision project"> -->
+            <div class="media-placeholder media-placeholder-wide">
+              <span class="media-file">assets/soccer-tracking.jpg</span>
+              <span class="media-caption">Annotated tracking frame</span>
+            </div>
+          </figure>
+        </div>
+      </article>
+
+      <article class="project" id="rise">
+        <header class="project-head">
+          <p class="project-meta">
+            <span class="date">Jun 2026 – Present</span>
+            <span class="tag">Founder, Palo Alto Chapter · West Coast Chapter Manager</span>
+          </p>
+          <h3>RISE Soccer Project (Palo Alto Chapter)</h3>
+        </header>
+        <p>Founded the Palo Alto chapter of a youth soccer nonprofit fiscally sponsored by Hack Club. Runs free weekly youth soccer sessions with 9 coaches, 70+ parents, and 90+ kids ($576+ raised in donations), and organized a local used-cleat drive across Palo Alto elementary schools.</p>
+        <div class="media-grid">
+          <!-- Drop a session or cleat-drive photo at assets/rise-session.jpg, then uncomment the img and remove the placeholder. -->
+          <figure class="media-slot">
+            <!-- <img src="assets/rise-session.jpg" alt="RISE Soccer Palo Alto session or used-cleat drive"> -->
+            <div class="media-placeholder media-placeholder-wide">
+              <span class="media-file">assets/rise-session.jpg</span>
+              <span class="media-caption">Session / cleat drive photo</span>
+            </div>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <section id="background" class="background wrap" aria-labelledby="background-heading">
+      <div class="section-head">
+        <h2 id="background-heading">Education &amp; Skills</h2>
+      </div>
+      <div class="background-grid">
+        <div>
+          <h3>Education</h3>
+          <p>Henry M. Gunn High School (Class of 2028)</p>
+          <p class="coursework">Coursework: Multivariable Calculus (Foothill College), Linear Algebra Honors, AP Physics C, AP Computer Science A, AP Calculus BC.</p>
+        </div>
+        <div>
+          <h3>Skills</h3>
+          <ul class="skill-list">
+            <li>Python</li>
+            <li>Java</li>
+            <li>PyTorch</li>
+            <li>LeRobot / ACT</li>
+            <li>YOLO / Computer Vision</li>
+            <li>Linux &amp; SocketCAN</li>
+            <li>Onshape CAD</li>
+            <li>Manual Mill &amp; Lathe</li>
+            <li>3D Printing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>Rafael Frans · Palo Alto, CA</p>
+      <p><a href="mailto:rafi.a.frans@gmail.com">rafi.a.frans@gmail.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
