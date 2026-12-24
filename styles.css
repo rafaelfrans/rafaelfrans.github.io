@@ -267,8 +267,6 @@ h1 {
 .media-slot img,
 .media-slot video {
   width: 100%;
-  max-height: 32rem;
-  object-fit: contain;
   border: 1px solid var(--line);
   background: #eceae4;
 }
@@ -390,6 +388,12 @@ h1 {
   .media-placeholder,
   .media-placeholder-wide {
     min-height: 9.25rem;
+  }
+
+  .media-grid-2 .media-slot {
+    width: 100%;
+    max-width: 24rem;
+    justify-self: center;
   }
 
   .project h3 {
