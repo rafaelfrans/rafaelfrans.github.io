@@ -53,8 +53,22 @@
             <li><a href="https://huggingface.co/datasets/rafaelfrans1/piper-push-combined-20261221">Hugging Face Dataset</a></li>
           </ul>
         </header>
-        <p>Set up leader-follower teleoperation and local ACT imitation learning on two 6-DoF AgileX PiPER-H arms running Ubuntu 22.04 with an RTX 5070, dual SocketCAN buses (1 Mbps per arm), LeRobot, and no ROS 2. Collected 87 teleoperated push-task episodes (22,142 frames at 15 fps across an overhead Logitech C922 and wrist-mounted Arducam), iterated through v0–v3 policies to fix single-side recovery and add overhead-camera completion detection, and published the dataset on Hugging Face. Next up: gripper pick-and-place tasks.</p>
+        <p>Set up leader-follower teleoperation and local ACT imitation learning on two 6-DoF AgileX PiPER-H arms running Ubuntu 22.04 with an RTX 5070, dual SocketCAN buses (1 Mbps per arm), LeRobot, and no ROS 2. Collected 87 teleoperated push-task episodes (22,142 frames at 15 fps across an overhead Logitech C922 and wrist-mounted Arducam), iterated through v0–v3 policies to fix single-side recovery and add overhead-camera completion detection, and published the dataset on Hugging Face. For gripper pick-and-place, the arms arrived without the AgileX adapter flanges, so I designed a custom wrist flange with a mount for the Arducam and 3D printed it (<a href="https://github.com/rafaelfrans/piper-lerobot/blob/main/hardware/wrist-mount-flange.step">STEP file</a>).</p>
         <div class="media-grid media-grid-2">
+          <figure class="media-slot">
+            <img src="assets/push-v1-rollout.gif" alt="v1 autonomous tape-push rollout on the PiPER-H follower arm">
+            <figcaption>v1 autonomous rollout</figcaption>
+          </figure>
+          <figure class="media-slot">
+            <img src="assets/push-v3-rollout.gif" alt="v3 autonomous tape-push rollout on the PiPER-H follower arm">
+            <figcaption>v3 autonomous rollout</figcaption>
+          </figure>
+        </div>
+        <div class="media-grid media-grid-2">
+          <figure class="media-slot">
+            <img src="assets/push-v1-training.gif" alt="Leader-follower teleoperation while collecting v1 push-task demonstrations">
+            <figcaption>v1 training</figcaption>
+          </figure>
           <!-- Drop a setup photo at assets/piper-rig.jpg, then uncomment the img and remove the placeholder div. -->
           <figure class="media-slot">
             <!-- <img src="assets/piper-rig.jpg" alt="PiPER-H leader-follower setup on the workbench"> -->
@@ -63,13 +77,15 @@
               <span class="media-caption">Setup photo</span>
             </div>
           </figure>
-          <!-- Drop a v3 rollout clip at assets/piper-v3-rollout.gif (or .mp4), then uncomment and remove the placeholder. For mp4, use a video tag instead of img. -->
+        </div>
+        <div class="media-grid media-grid-2">
           <figure class="media-slot">
-            <!-- <img src="assets/piper-v3-rollout.gif" alt="v3 autonomous push-task rollout on the PiPER-H follower arm"> -->
-            <div class="media-placeholder">
-              <span class="media-file">assets/piper-v3-rollout.gif</span>
-              <span class="media-caption">v3 autonomous rollout</span>
-            </div>
+            <img src="assets/piper-flange-1.jpg" alt="Onshape CAD model of the custom PiPER wrist flange with a camera mount">
+            <figcaption>Wrist flange CAD</figcaption>
+          </figure>
+          <figure class="media-slot">
+            <img src="assets/piper-flange-2.jpg" alt="3D-printed wrist flange mounted on the PiPER arm with the Arducam and gripper">
+            <figcaption>Printed flange on the follower arm</figcaption>
           </figure>
         </div>
       </article>
